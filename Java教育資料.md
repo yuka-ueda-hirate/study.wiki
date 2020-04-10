@@ -1,2 +1,4 @@
 #教育資料
 * [ブラックジャック](https://www.sejuku.net/blog/91446)
+* [ジャバカレー](http://www.groovy-number.com/java/sample/JavaCurry.html)
+* [じゃんけんゲーム](https://original-game.com/java-janken-game-program/)
