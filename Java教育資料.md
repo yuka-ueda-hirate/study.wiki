@@ -2,4 +2,4 @@
 * [ブラックジャック](https://www.sejuku.net/blog/91446)
 * [ジャバカレー](http://www.groovy-number.com/java/sample/JavaCurry.html)
 * [じゃんけんゲーム](https://original-game.com/java-janken-game-program/)
-* エンジニアの[エンジニアの入り口](https://eng-entrance.com/category/java/java-question)
+* [エンジニアの入り口](https://eng-entrance.com/category/java/java-question)2020/04/13
